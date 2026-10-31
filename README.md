@@ -22,9 +22,9 @@ Projects not publicly available on GitHub but are coding adjacent:
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Humanizing My AI Bot Reorg](https://blog.justinpaulhammond.com/Justin-Hammond/humanizing-my-ai-bot-reorg)
 - [Lessons Learned Overhauling 7 Client Libraries](https://blog.justinpaulhammond.com/Justin-Hammond/lessons-learned-overhauling-7-client-libraries)
 - [How to Win Friends and Influence People Book Notes](https://blog.justinpaulhammond.com/Justin-Hammond/how-to-win-friends-and-influence-people-book-notes)
 - [The One Line Traefik/Docker Config That Broke My Routing](https://blog.justinpaulhammond.com/Justin-Hammond/the-one-line-traefik-docker-config-that-broke-my-routing)
 - [Do Not Hold the Picture Button Down on iPhone for Videos, You&amp;#039;ll Regret It](https://blog.justinpaulhammond.com/Justin-Hammond/do-not-hold-the-picture-button-down-on-i-phone-for-videos-youll-regret-it)
-- [Book Notes: Engineering Management for the Rest of Us](https://blog.justinpaulhammond.com/Justin-Hammond/book-notes-engineering-management-for-the-rest-of-us)
 <!-- BLOG-POST-LIST:END -->
