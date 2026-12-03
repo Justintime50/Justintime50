@@ -1,30 +1,24 @@
-# Hey, I'm Justin Hammond 👋
+# Justin Hammond
 
-[![GitHub](assets/github.png)](https://github.com/justintime50)
-[![LinkedIn](assets/linkedin.png)](https://linkedin.com/in/justin-hammond)
-[![YouTube](assets/youtube.png)](https://youtube.com/c/JustinHammond)
-[![Twitter](assets/twitter.png)](https://twitter.com/Justintime_50)
-[![Stack Overflow](assets/stack-overflow.png)](https://stackoverflow.com/users/6064135/justin-hammond?tab=profile)
-[![Blog](assets/rss.png)](https://blog.justinpaulhammond.com)
+<img src="https://files.justinpaulhammond.com/site/avatar.png" width="64" height="64" alt="Justin Hammond">
 
-## Technical Founder @ [Golf Rocket](https://github.com/golf-rocket) | Senior Software Engineer
+**Senior Software Engineer, Developer Relations @ [EasyPost](https://www.easypost.com)**
 
-I love all things tech. I've been programming for 20+ years, tinkering with electronics for 15+ years, and founding or building tech companies for 10+ years. I'm an open source fanatic, Apple fanboy, and love to explore new tech. I spend my time coding open source projects, tinkering with electronics and new tech products, and consulting teams on how to get things done.
+I help developers ship with the EasyPost API and build open source.
 
-## Noteworthy Projects
+[![Visit justinpaulhammond.com](https://img.shields.io/badge/Visit_my_website-justinpaulhammond.com-8fd4a4?style=flat-square&labelColor=0b0e13&color=8fd4a4)](https://justinpaulhammond.com)
 
-Projects not publicly available on GitHub but are coding adjacent:
+The rest of my story, work, and writing lives on [justinpaulhammond.com](https://justinpaulhammond.com).
 
-- **[Crazy Color Clash](https://apps.apple.com/us/app/crazy-color-clash/id1641436535):** My iOS game, is available on the App Store for free! Visit [crazycolorclash.com](https://crazycolorclash.com) for more details.
-- **Magic Mirror**: I built a Magic Mirror which combines the best of software and hardware. [Read all about it](https://blog.justinpaulhammond.com/justin-hammond/building-my-magic-mirror).
-- More details _may_ be found on my website: [justinpaulhammond.com](https://justinpaulhammond.com)
+## Contact
 
-## Latest Blog Posts
+The best way to reach me is on X, where I'm [@Justintime_50](https://twitter.com/Justintime_50).
 
-<!-- BLOG-POST-LIST:START -->
-- [Humanizing My AI Bot Reorg](https://blog.justinpaulhammond.com/Justin-Hammond/humanizing-my-ai-bot-reorg)
-- [Lessons Learned Overhauling 7 Client Libraries](https://blog.justinpaulhammond.com/Justin-Hammond/lessons-learned-overhauling-7-client-libraries)
-- [How to Win Friends and Influence People Book Notes](https://blog.justinpaulhammond.com/Justin-Hammond/how-to-win-friends-and-influence-people-book-notes)
-- [The One Line Traefik/Docker Config That Broke My Routing](https://blog.justinpaulhammond.com/Justin-Hammond/the-one-line-traefik-docker-config-that-broke-my-routing)
-- [Do Not Hold the Picture Button Down on iPhone for Videos, You&amp;#039;ll Regret It](https://blog.justinpaulhammond.com/Justin-Hammond/do-not-hold-the-picture-button-down-on-i-phone-for-videos-youll-regret-it)
-<!-- BLOG-POST-LIST:END -->
+<p>
+  <a href="https://github.com/Justintime50"><img src="assets/github.png" width="28" height="28" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/justin-hammond"><img src="assets/linkedin.png" width="28" height="28" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/c/JustinHammond"><img src="assets/youtube.png" width="28" height="28" alt="YouTube"></a>
+  <a href="https://twitter.com/Justintime_50"><img src="assets/twitter.png" width="28" height="28" alt="X"></a>
+  <a href="https://stackoverflow.com/users/6064135/justin-hammond?tab=profile"><img src="assets/stack-overflow.png" width="28" height="28" alt="Stack Overflow"></a>
+  <a href="https://blog.justinpaulhammond.com"><img src="assets/rss.png" width="28" height="28" alt="Blog"></a>
+</p>
