@@ -2,7 +2,7 @@
 
 <img src="https://files.justinpaulhammond.com/site/avatar.png" width="64" height="64" alt="Justin Hammond">
 
-**Senior Software Engineer, Developer Relations @ [EasyPost](https://www.easypost.com)**
+**Senior Software Engineer, Developer Relations @[EasyPost](https://www.easypost.com)**
 
 I help developers ship with the EasyPost API and build open source.
 
